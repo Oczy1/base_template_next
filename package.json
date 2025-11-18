@@ -1,0 +1,29 @@
+{
+  "name": "template",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "license": "ISC",
+  "keywords": [],
+  "author": "Oczy",
+  "scripts": {
+    "dev": "npm-run-all --parallel dev:site dev:backend",
+    "build": "npm-run-all --parallel build:site build:backend",
+    "dev:site": "cd site && npm run dev",
+    "dev:backend": "cd backend && npm run dev",
+    "build:site": "cd site && npm run build",
+    "build:backend": "cd backend && npm run build",
+    "install:site": "cd site && npm install",
+    "install:backend": "cd backend && npm install",
+    "install:all": "npm-run-all --parallel install:site install:backend",
+    "prisma:generate": "cd backend && npx prisma generate",
+    "prisma:push": "cd backend && npx prisma db push",
+    "prisma:deploy": "cd backend && npx prisma migrate deploy",
+    "start": "pm2 startOrRestart ecosystem.config.js --update-env",
+    "compose:up": "docker compose pull && docker compose up -d",
+    "compose:ps": "docker compose ps"
+  },
+  "dependencies": {
+    "npm-run-all2": "^8.0.4"
+  }
+}

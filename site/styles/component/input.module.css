@@ -1,0 +1,10 @@
+.input {
+  background-color: var(--mantine-color-gray-0);
+  border: 1px solid var(--mantine-color-dark-0);
+  color: var(--mantine-color-gray-9);
+  font-family: monospace;
+  &::placeholder {
+    color: var(--mantine-color-gray-6);
+    font-family: monospace;
+  }
+}
